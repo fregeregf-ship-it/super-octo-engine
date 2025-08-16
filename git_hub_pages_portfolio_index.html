@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>بورتفوليو – اسمك هنا</title>
+  <meta name="description" content="بورتفوليو شخصي بسيط وسريع الاستضافة على GitHub Pages." />
+  <style>
+    :root{
+      --bg:#0f1222; --card:#161a2f; --muted:#9aa3b2; --text:#eaf0ff; --accent:#6cb7ff; --accent2:#c1ff72; --ring:0 0 0 3px rgba(108,183,255,.35)
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Arial,"Apple Color Emoji","Segoe UI Emoji";background:linear-gradient(180deg,#0c1021, #0f1222 30%, #0f1222 70%, #0c1021);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block;border-radius:16px}
+
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    .nav{position:sticky;top:0;background:rgba(15,18,34,.7);backdrop-filter:blur(8px);border-bottom:1px solid #22263f;z-index:10}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:34px;height:34px;border-radius:10px;background:conic-gradient(from 180deg,var(--accent),#8ee3ff,#a2ffca,var(--accent2));box-shadow:0 8px 24px rgba(108,183,255,.25)}
+    .brand h1{font-size:18px;margin:0}
+    .menu{display:flex;gap:18px}
+    .menu a{padding:10px 12px;border-radius:12px;opacity:.85}
+    .menu a:hover{background:#1a1f3c;opacity:1}
+    .cta{padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#0a0f1f;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:28px;padding-block:48px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;border:1px solid #2a2f52;color:var(--muted)}
+    .title{font-size:42px;line-height:1.1;margin:14px 0 8px}
+    .subtitle{color:var(--muted);margin:0 0 20px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:14px;border:1px solid #2a2f52}
+    .btn.primary{background:#192143;border-color:#2b3a6a}
+    .btn.primary:hover{outline:var(--ring)}
+
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border:1px solid #23284a;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .muted{color:var(--muted)}
+
+    .section{padding-block:40px}
+    .section h2{margin:0 0 14px;font-size:26px}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+
+    .skills{display:flex;gap:10px;flex-wrap:wrap}
+    .chip{padding:8px 12px;border:1px solid #2a2f52;border-radius:999px;background:#141a33}
+
+    .project{display:flex;flex-direction:column;gap:12px}
+    .project .meta{display:flex;justify-content:space-between;align-items:center}
+
+    .timeline{border-inline-start:2px dashed #2a2f52;margin:6px 0;padding-inline-start:16px}
+    .timeline li{margin:10px 0}
+
+    footer{padding:30px;border-top:1px solid #22263f;color:var(--muted);text-align:center}
+
+    .kbd{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;background:#11162b;border:1px solid #2a2f52;border-bottom-width:3px;border-radius:8px;padding:2px 6px}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .menu{display:none}
+    }
+  </style>
+</head>
+<body>
+  <!-- ناف بار -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><div class="logo" aria-hidden="true"></div><h1>اسمك هنا</h1></div>
+      <div class="menu">
+        <a href="#about">نبذة</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#skills">المهارات</a>
+        <a href="#contact" class="cta">تواصل</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- هيرو -->
+  <header class="container hero">
+    <div>
+      <span class="pill">متاح للعمل الحر • بناء مواقع وتطبيقات</span>
+      <h2 class="title">مصمم/مطوّر واجهات أمامية يصنع تجارب رقمية نظيفة وسريعة.</h2>
+      <p class="subtitle">اكتب جملة تعريفية قصيرة عن نفسك وما الذي تميّزك به. مثال: لدي خبرة 3 سنوات في تصميم وتطوير مواقع تفاعلية باستخدام HTML/CSS/JS وReact.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">شاهد أعمالي</a>
+        <a class="btn" href="#contact">اطلب عرض سعر</a>
+        <a class="btn" href="CV.pdf" target="_blank" rel="noopener">السيرة الذاتية</a>
+      </div>
+      <div class="section">
+        <div class="cards">
+          <div class="card"><h3>+20 مشروع</h3><p class="muted">مواقع وصفحات هبوط وتطبيقات صغيرة</p></div>
+          <div class="card"><h3>+12 عميل</h3><p class="muted">شركات ناشئة، متاجر إلكترونية، أفراد</p></div>
+          <div class="card"><h3>~98% رضا</h3><p class="muted">تقييمات ممتازة في التسليم والجودة</p></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1200&auto=format&fit=crop" alt="لقطة مكتب حديث" />
+    </div>
+  </header>
+
+  <!-- نبذة -->
+  <section id="about" class="container section">
+    <h2>نبذة سريعة</h2>
+    <div class="grid-2">
+      <div class="card">
+        <p>أنا <strong>اسمك</strong> مطوّر واجهات أمامية من <strong>مدينتك</strong>. أُتقن بناء واجهات عصرية مستجيبة ومراعية للوصول. أحب ترتيب الأنظمة التصميمية وإعادة استخدام المكوّنات لسرعة التطوير.</p>
+        <ul class="timeline">
+          <li>2023–الآن: مطوّر حر – مواقع وصفحات هبوط</li>
+          <li>2021–2023: شركة س – مطوّر واجهات أمامية</li>
+          <li>2020: بكالوريوس/دبلومة في …</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الخدمات</h3>
+        <ul>
+          <li>تصميم وتطوير مواقع ثابتة وسريعة (Landing/Portfolio)</li>
+          <li>تحسين الأداء ونتائج Lighthouse وSEO الأساسي</li>
+          <li>تحويل تصميم Figma إلى كود نظيف</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- المشاريع -->
+  <section id="projects" class="container section">
+    <h2>مختارات من الأعمال</h2>
+    <div class="grid-3">
+      <article class="card project">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop" alt="مشروع 1" />
+        <div class="meta">
+          <h3>لوحة تحكّم متجر</h3>
+          <a class="pill" href="#" target="_blank" rel="noopener">مشاهدة</a>
+        </div>
+        <p class="muted">لوحة تحكّم لإدارة الطلبات والمخزون مبنية بـ HTML/CSS/JS.</p>
+      </article>
+      <article class="card project">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop" alt="مشروع 2" />
+        <div class="meta">
+          <h3>موقع شركة ناشئة</h3>
+          <a class="pill" href="#" target="_blank" rel="noopener">مشاهدة</a>
+        </div>
+        <p class="muted">صفحة هبوط سريعة مع نماذج اتصال وتتبع أساسيات SEO.</p>
+      </article>
+      <article class="card project">
+        <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?q=80&w=1200&auto=format&fit=crop" alt="مشروع 3" />
+        <div class="meta">
+          <h3>Portfolio تفاعلي</h3>
+          <a class="pill" href="#" target="_blank" rel="noopener">مشاهدة</a>
+        </div>
+        <p class="muted">موقع شخصي قابل للتخصيص مع تأثيرات لطيفة وأداء ممتاز.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- المهارات -->
+  <section id="skills" class="container section">
+    <h2>المهارات والأدوات</h2>
+    <div class="card">
+      <div class="skills">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Git & GitHub</span>
+        <span class="chip">Figma</span>
+        <span class="chip">SEO Basics</span>
+        <span class="chip">Accessibility</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact" class="container section">
+    <h2>تواصل معي</h2>
+    <div class="grid-2">
+      <form class="card" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <label>الاسم<br /><input name="name" required class="input" /></label>
+        <label>البريد<br /><input type="email" name="email" required class="input" /></label>
+        <label>رسالتك<br /><textarea name="message" rows="5" required class="input"></textarea></label>
+        <button class="btn primary" type="submit">إرسال</button>
+      </form>
+      <div class="card">
+        <p class="muted">أو راسلني مباشرة:</p>
+        <p>📧 <a href="mailto:you@email.com">you@email.com</a></p>
+        <p>🐙 <a href="https://github.com/USERNAME" target="_blank" rel="noopener">github.com/USERNAME</a></p>
+        <p>💼 <a href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">linkedin.com/in/USERNAME</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> اسمك هنا — مبنيّ بـ HTML/CSS ويُستضاف على GitHub Pages
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
